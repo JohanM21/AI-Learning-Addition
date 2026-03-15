@@ -1,2 +1,11 @@
 # AI-Learning-Addition
-A simple 3 parameters AI using a dot product to predict the result of an addition and learn using backpropagation.
+
+This is a simple code building an addition dataset and a 3 parameters AI that will use this dataset to learn addition. 
+
+There are 3 main steps :
+
+1 --> Data Generation
+
+2 --> Algorithm Creation (neural network creation, Forward pass formula and backpropagation for learning)
+
+3 --> The final test measuring the average of errors
