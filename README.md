@@ -1,6 +1,6 @@
 # AI-Learning-Addition
 
-This is a simple code building an addition dataset and a 3 parameters AI that will use this dataset to learn addition. 
+This is a simple python code building an addition dataset as well as a 3 parameters AI that will use this dataset to learn addition. 
 
 There are 3 main steps :
 
